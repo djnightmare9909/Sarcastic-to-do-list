@@ -1,0 +1,5 @@
+{
+  "name": "Anxious To-Do List",
+  "description": "A dynamic to-do list that gets more anxious as your task list grows, using Gemini to provide encouragement and help you break down tasks.",
+  "requestFramePermissions": []
+}
